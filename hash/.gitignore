@@ -1,0 +1,8 @@
+encrypt
+decrypt
+hash
+*.exe
+*.out
+*.o
+*.obj
+
